@@ -1,37 +1,15 @@
 # Hi, I'm JackTheProject
 
-[![Profile Views](https://komarev.com/ghpvc/?username=xqmo910-code&style=flat-square&color=blue)](https://github.com/xqmo910-code)
-[![GitHub followers](https://img.shields.io/github/followers/xqmo910-code?style=flat-square)](https://github.com/xqmo910-code)
+I build practical Python tools for code analysis, computer vision, and browser automation. Everything here is open source and targets both Linux and Windows.
 
-Building practical, cross-platform (**Linux & Windows**) developer tools, static analysis engines, and computer vision web apps in Python.
+## Projects
 
----
+| Project | What it does | Built with | Status |
+|---------|--------------|------------|--------|
+| [**code-health-bot**](https://github.com/xqmo910-code/code-health-bot) | Scans codebases for security, quality, and performance issues, with HTML, JSON, and SARIF reports | Python, FastAPI | [![CI](https://github.com/xqmo910-code/code-health-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/xqmo910-code/code-health-bot/actions/workflows/ci.yml) |
+| [**face_beauty**](https://github.com/xqmo910-code/face_beauty) | Measures facial proportions and symmetry from a photo, processed locally | Python, Flask, dlib, OpenCV | [![CI](https://github.com/xqmo910-code/face_beauty/actions/workflows/ci.yml/badge.svg)](https://github.com/xqmo910-code/face_beauty/actions/workflows/ci.yml) |
+| [**gmaps-business-extractor**](https://github.com/xqmo910-code/gmaps-business-extractor) | Looks up public business details on Google Maps from the command line | Python, Playwright | [![CI](https://github.com/xqmo910-code/gmaps-business-extractor/actions/workflows/ci.yml/badge.svg)](https://github.com/xqmo910-code/gmaps-business-extractor/actions/workflows/ci.yml) |
 
-## Featured Open-Source Projects
+## Get in touch
 
-| Project | Description | Status | Stack |
-|---------|-------------|--------|-------|
-| [**code-health-bot**](https://github.com/xqmo910-code/code-health-bot) | Zero-dependency static code analyzer, security scanner & FastAPI REST server with HTML/JSON/SARIF reports | ![CI](https://github.com/xqmo910-code/code-health-bot/actions/workflows/ci.yml/badge.svg) | `Python` `FastAPI` `SARIF` `CI/CD` |
-| [**face_beauty**](https://github.com/xqmo910-code/face_beauty) | Privacy-first 68-point facial landmark and golden-ratio symmetry analyzer web app | ![CI](https://github.com/xqmo910-code/face_beauty/actions/workflows/ci.yml/badge.svg) | `Python` `Flask` `dlib` `OpenCV` |
-| [**maps**](https://github.com/xqmo910-code/maps) | Cross-platform Playwright CLI tool for Google Maps business extraction and session management | ![CI](https://github.com/xqmo910-code/maps/actions/workflows/ci.yml/badge.svg) | `Python` `Playwright` `Pytest` |
-
----
-
-## Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-
----
-
-## GitHub Stats
-
-![JackTheProject's GitHub stats](https://github-readme-stats.vercel.app/api?username=xqmo910-code&show_icons=true&theme=transparent)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=xqmo910-code&layout=compact&theme=transparent)
+Found a bug or have an idea? Open an issue in the relevant repository.
