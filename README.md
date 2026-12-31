@@ -9,11 +9,11 @@ Building practical, cross-platform (**Linux & Windows**) developer tools, static
 
 ## Featured Open-Source Projects
 
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [**code-health-bot**](https://github.com/xqmo910-code/code-health-bot) | Zero-dependency static code analyzer, security scanner & FastAPI REST server with HTML/JSON/SARIF reports and GitHub Actions CI | `Python` `FastAPI` `SARIF` `CI/CD` |
-| [**face_beauty**](https://github.com/xqmo910-code/face_beauty) | Privacy-first facial landmark (68-point) and golden-ratio symmetry analyzer web app | `Python` `Flask` `dlib` `OpenCV` |
-| [**maps**](https://github.com/xqmo910-code/maps) | Cross-platform Playwright CLI tool for Google Maps business extraction and session management | `Python` `Playwright` `Pytest` |
+| Project | Description | Status | Stack |
+|---------|-------------|--------|-------|
+| [**code-health-bot**](https://github.com/xqmo910-code/code-health-bot) | Zero-dependency static code analyzer, security scanner & FastAPI REST server with HTML/JSON/SARIF reports | ![CI](https://github.com/xqmo910-code/code-health-bot/actions/workflows/ci.yml/badge.svg) | `Python` `FastAPI` `SARIF` `CI/CD` |
+| [**face_beauty**](https://github.com/xqmo910-code/face_beauty) | Privacy-first 68-point facial landmark and golden-ratio symmetry analyzer web app | ![CI](https://github.com/xqmo910-code/face_beauty/actions/workflows/ci.yml/badge.svg) | `Python` `Flask` `dlib` `OpenCV` |
+| [**maps**](https://github.com/xqmo910-code/maps) | Cross-platform Playwright CLI tool for Google Maps business extraction and session management | ![CI](https://github.com/xqmo910-code/maps/actions/workflows/ci.yml/badge.svg) | `Python` `Playwright` `Pytest` |
 
 ---
 
