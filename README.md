@@ -1,4 +1,4 @@
-# Hi, I'm xqmo910-code
+# Hi, I'm JackTheProject
 
 [![Profile Views](https://komarev.com/ghpvc/?username=xqmo910-code&style=flat-square&color=blue)](https://github.com/xqmo910-code)
 [![GitHub followers](https://img.shields.io/github/followers/xqmo910-code?style=flat-square)](https://github.com/xqmo910-code)
@@ -33,5 +33,5 @@ Building practical, cross-platform (**Linux & Windows**) developer tools, static
 
 ## GitHub Stats
 
-![xqmo910-code's GitHub stats](https://github-readme-stats.vercel.app/api?username=xqmo910-code&show_icons=true&theme=transparent)
+![JackTheProject's GitHub stats](https://github-readme-stats.vercel.app/api?username=xqmo910-code&show_icons=true&theme=transparent)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=xqmo910-code&layout=compact&theme=transparent)
